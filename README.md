@@ -375,6 +375,10 @@ npm run dev
 
 推送 `v<版本号>` 标签会触发 [发布流程](.github/workflows/release.yml): 在 Windows, macOS (Intel 和 Apple 芯片) 和 Linux (x64 和 arm64) 的原生环境里各自构建, 启动检查通过后, 把 12 个安装包和免安装包, 连同 `SHA256SUMS.txt`, 发布到 GitHub Releases. 每个版本的说明在 [`packaging/releases/`](packaging/releases).
 
+### 此 fork 的开发分支
+
+[Jiangzhiyan 的分支比较](https://github.com/Jiangzhiyan/Fy1Sync/compare/main...fix/youtube-trusted-ca)列出 `fix/youtube-trusted-ca` 相对本仓库 `main` 的改动。安装应用时，可以从[上游发布页](https://github.com/Fy1ng/Fy1Sync/releases)选择对应平台的安装包。
+
 ### 参与
 
 发现问题或有想法, 欢迎提 [Issue](https://github.com/Fy1ng/Fy1Sync/issues). 提交代码前请先跑一遍 `npm run typecheck` 和 `npm test`.
